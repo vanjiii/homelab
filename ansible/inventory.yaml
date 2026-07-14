@@ -1,0 +1,8 @@
+rpis:
+  hosts:
+    argus:
+      ansible_host: 192.168.50.132
+      ansible_user: vnj
+    heimdall:
+      ansible_host: 192.168.50.108
+      ansible_user: vnj
