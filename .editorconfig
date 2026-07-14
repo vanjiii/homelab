@@ -1,0 +1,27 @@
+# EditorConfig: https://editorconfig.org
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = tab
+indent_size = 4
+
+# YAML forbids tabs for indentation entirely (spec-level restriction,
+# not just style) — Ansible playbooks/roles, docker-compose, etc.
+[*.{yml,yaml}]
+indent_style = space
+indent_size = 2
+
+# Markdown: trailing whitespace can be meaningful (line breaks),
+# so don't strip it
+[*.md]
+trim_trailing_whitespace = false
+
+# Makefiles require tab indentation for recipe lines — this is
+# enforced by make itself, not a style preference
+[Makefile]
+indent_style = tab
+indent_size = 4
