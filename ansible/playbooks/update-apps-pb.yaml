@@ -1,0 +1,14 @@
+- name: Update running containers
+  hosts: all
+  become: true
+  tasks:
+    # - name: Pull latest image
+    #   community.docker.docker_image:
+    #     name: "{{ app_image }}"
+    #     source: pull
+    # - name: Recreate container with new image
+    #   community.docker.docker_container:
+    #     name: "{{ app_name }}"
+    #     image: "{{ app_image }}"
+    #     recreate: true
+    #     state: started

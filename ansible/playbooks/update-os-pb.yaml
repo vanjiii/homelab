@@ -1,0 +1,17 @@
+- name: Update host OS packages
+  hosts: all
+  # become: true        # become su
+  # serial: 1           # rolling update, don't patch everything at once
+  # tasks:
+  #   - name: Update all packages
+  #     # dnf:                # or apt, depending on your distro mix
+  #     #   name: "*"
+  #     #   state: latest
+  #   - name: Check if reboot required
+  #     stat:
+  #       path: /var/run/reboot-required   # apt-based; dnf has needs-restarting
+  #     register: reboot_required
+  #   - name: Reboot if needed
+  #     reboot:
+  #       reboot_timeout: 600
+  #     when: reboot_required.stat.exists
